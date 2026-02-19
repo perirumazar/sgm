@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="it" class="no-js">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Showroom Render | SGM Costruzioni</title>
+  <meta name="description" content="Showroom dei render architettonici SGM: interni, esterni, cucine, bagni, facciate e concept sostenibili." />
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#22c55e"/>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#contenuto">Salta al contenuto</a>
+
+  <header data-elev>
+    <div class="container nav" role="navigation" aria-label="Principale">
+      <a class="brand" href="index.html" data-vt="link" aria-label="Torna alla Home">
+        <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+          <defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#22c55e" /><stop offset="1" stop-color="#16a34a" /></linearGradient></defs>
+        <path d="M8 40 L32 16 L56 40 V56 H8 Z" fill="url(#g1)" />
+        <rect x="24" y="40" width="16" height="16" rx="2" fill="#0ea5e9" opacity=".9" />
+        </svg>
+        <span>SGM Costruzioni</span>
+      </a>
+
+      <nav id="menu" aria-expanded="false">
+        <button class="btn sec menu-btn" aria-controls="menu" aria-expanded="false" aria-label="Apri menu" data-action="menu">Menu</button>
+        <ul>
+          <li><a href="index.html#servizi" data-vt="link">Servizi</a></li>
+          <li><a href="index.html#processo" data-vt="link">Metodo</a></li>
+          <li><a href="index.html#progetti" data-vt="link">Progetti</a></li>
+          <li><a class="btn" href="index.html#preventivo" data-vt="link">Richiedi preventivo</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenuto" class="container section">
+    <header class="page-hero">
+      <h1 class="reveal">Showroom render</h1>
+      <p class="muted reveal">Concept e render fotorealistici per interni ed esterni. Filtra per categoria e apri a schermo pieno.</p>
+
+      <div class="chips reveal" role="tablist" aria-label="Filtra per categoria" id="filters">
+        <button class="chip is-active" role="tab" aria-selected="true" data-filter="all">Tutti</button>
+        <button class="chip" role="tab" aria-selected="false" data-filter="interni">Interni</button>
+        <button class="chip" role="tab" aria-selected="false" data-filter="esterni">Esterni</button>
+        <button class="chip" role="tab" aria-selected="false" data-filter="cucine">Cucine</button>
+        <button class="chip" role="tab" aria-selected="false" data-filter="bagni">Bagni</button>
+        <button class="chip" role="tab" aria-selected="false" data-filter="facciate">Facciate</button>
+        <button class="chip" role="tab" aria-selected="false" data-filter="eco">Eco & NZEB</button>
+      </div>
+    </header>
+
+    <section class="showroom" id="showroom" aria-live="polite">
+      <article class="render-card reveal" data-tags="interni cucine">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1493666438817-866a91353ca9?q=80&w=2070&auto=format&fit=crop" alt="Render cucina luminosa con isola" loading="lazy">
+          <figcaption>
+            <h3>Cucina luminosa</h3>
+            <p class="muted">Legno naturale, piani in quarzo, illuminazione LED integrata.</p>
+          </figcaption>
+        </figure>
+      </article>
+
+      <article class="render-card reveal" data-tags="esterni facciate eco">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?q=80&w=2070&auto=format&fit=crop" alt="Render facciata ventilata con pannelli fotovoltaici" loading="lazy">
+          <figcaption>
+            <h3>Facciata ventilata NZEB</h3>
+            <p class="muted">Rivestimento ceramico, fotovoltaico integrato, schermature solari.</p>
+          </figcaption>
+        </figure>
+      </article>
+
+      <article class="render-card reveal" data-tags="interni bagni">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1501183638710-841dd1904471?q=80&w=2069&auto=format&fit=crop" alt="Render bagno minimal con doccia walk-in" loading="lazy">
+          <figcaption>
+            <h3>Bagno minimal</h3>
+            <p class="muted">Tadelakt chiaro, rubinetteria nera, doccia walk-in.</p>
+          </figcaption>
+        </figure>
+      </article>
+
+      <article class="render-card reveal" data-tags="esterni facciate">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1505691723518-36a5ac3b2d52?q=80&w=2069&auto=format&fit=crop" alt="Render villa moderna con grandi vetrate" loading="lazy">
+          <figcaption>
+            <h3>Villa moderna</h3>
+            <p class="muted">Volumi puri, vetrate a tutta altezza, ombreggiamento naturale.</p>
+          </figcaption>
+        </figure>
+      </article>
+
+      <article class="render-card reveal" data-tags="interni">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?q=80&w=1974&auto=format&fit=crop" alt="Render living open space con parquet" loading="lazy">
+          <figcaption>
+            <h3>Living open space</h3>
+            <p class="muted">Open-space con parquet e luce naturale a sud.</p>
+          </figcaption>
+        </figure>
+      </article>
+
+      <article class="render-card reveal" data-tags="esterni eco">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1507089947368-19c1da9775ae?q=80&w=1974&auto=format&fit=crop" alt="Render tetto verde e fotovoltaico" loading="lazy">
+          <figcaption>
+            <h3>Tetto verde</h3>
+            <p class="muted">Copertura verde estensiva con pannelli FV orientati a sud.</p>
+          </figcaption>
+        </figure>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footbar">
+      <small>© <span id="year"></span> SGM Costruzioni s.r.l. • Tutti i diritti riservati</small>
+      <a class="btn sec" href="#" aria-label="Vai all'inizio">↑ Torna su</a>
+    </div>
+  </footer>
+
+  <dialog id="lightbox" aria-label="Anteprima immagine" class="lightbox">
+    <button class="close" aria-label="Chiudi" data-action="close">✕</button>
+    <img alt="Anteprima" id="lb-img" />
+    <p id="lb-cap" class="muted"></p>
+    <button class="prev" aria-label="Precedente" data-action="prev">‹</button>
+    <button class="next" aria-label="Successivo" data-action="next">›</button>
+  </dialog>
+
+  <script>
+    const $ = (s,el=document)=>el.querySelector(s); const $$=(s,el=document)=>Array.from(el.querySelectorAll(s));
+
+    const header = document.querySelector('header[data-elev]');
+    const onScroll = () => header && header.classList.toggle('scrolled', window.scrollY > 10);
+    window.addEventListener('scroll', onScroll); onScroll();
+    $$('[data-action="menu"]').forEach(btn=>{
+      btn.addEventListener('click',()=>{
+        const nav = btn.closest('nav'); const open = nav.getAttribute('aria-expanded')==='true';
+        nav.setAttribute('aria-expanded', String(!open));
+        btn.setAttribute('aria-expanded', String(!open));
+        btn.setAttribute('aria-label', !open ? 'Chiudi menu' : 'Apri menu');
+      });
+    });
+
+    (()=>{const pr=matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if(pr){$$('.reveal').forEach(e=>e.classList.add('in'));return;}
+      const obs=new IntersectionObserver((en,o)=>en.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');o.unobserve(e.target);}}),{threshold:.12});
+      $$('.reveal, .render-card').forEach(el=>{el.classList.add('reveal'); obs.observe(el);});
+    })();
+
+    const y=$('#year'); if(y) y.textContent=new Date().getFullYear();
+
+    const grid = $('#showroom');
+    const cards = $$('.render-card', grid);
+    const chips = $$('#filters .chip');
+
+    const setActive = f => chips.forEach(c=>c.classList.toggle('is-active', (c.dataset.filter||'all')===f));
+    const applyFilter = f => cards.forEach(card=>{
+      const tags=(card.dataset.tags||'').split(/\s+/);
+      const show = f==='all' ? true : tags.includes(f);
+      card.classList.toggle('hide', !show); card.setAttribute('aria-hidden', String(!show));
+    });
+
+    chips.forEach(chip=>{
+      chip.addEventListener('click', ()=>{ const f=chip.dataset.filter||'all'; setActive(f); applyFilter(f); });
+    });
+
+    const dlg = $('#lightbox'), lbImg=$('#lb-img'), lbCap=$('#lb-cap');
+    const btnPrev=$('[data-action="prev"]'), btnNext=$('[data-action="next"]'), btnClose=$('[data-action="close"]');
+    let current = 0;
+    const visibleCards = () => cards.filter(c=>!c.classList.contains('hide'));
+    const show = (idx)=>{
+      const list=visibleCards(); if(!list.length) return;
+      current=(idx+list.length)%list.length;
+      const fig=list[current].querySelector('figure'); const img=fig.querySelector('img'); const title=fig.querySelector('h3')?.textContent||'';
+      lbImg.src=img.src; lbImg.alt=img.alt||title||'Anteprima'; lbCap.textContent=title;
+      if(!dlg.open) dlg.showModal();
+    };
+
+    cards.forEach((card,i)=>{
+      card.addEventListener('click',(e)=>{ if(!e.target.closest('img')) return;
+        const list=visibleCards(); const baseIndex=list.indexOf(card); show(baseIndex>=0?baseIndex:i);
+      });
+    });
+    btnPrev?.addEventListener('click',()=>show(current-1));
+    btnNext?.addEventListener('click',()=>show(current+1));
+    btnClose?.addEventListener('click',()=>dlg.close());
+    dlg?.addEventListener('click',(e)=>{const r=dlg.getBoundingClientRect(); const inside=r.top<=e.clientY&&e.clientY<=r.bottom&&r.left<=e.clientX&&e.clientX<=r.right; if(!inside) dlg.close();});
+    window.addEventListener('keydown',(e)=>{if(!dlg.open) return; if(e.key==='Escape') dlg.close(); if(e.key==='ArrowLeft') show(current-1); if(e.key==='ArrowRight') show(current+1);});
+  </script>
+</body>
+</html>
